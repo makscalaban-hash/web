@@ -1,0 +1,15 @@
+# IDE
+.idea/
+.vscode/
+
+# Виртуальные окружения
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Базы данных
+*.sqlite*
